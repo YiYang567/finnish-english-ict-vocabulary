@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "finnish": "tietokanta",
+    "english": "database",
+    "partOfSpeech": "noun",
+    "category": "Database",
+    "example": "Tietokanta tallentaa tietoja.",
+    "source": "Test entry"
+  },
+  {
+    "id": 2,
+    "finnish": "ohjelmointi",
+    "english": "programming",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Ohjelmointi vaatii harjoittelua.",
+    "source": "Test entry"
+  },
+  {
+    "id": 3,
+    "finnish": "tietoturva",
+    "english": "information security",
+    "partOfSpeech": "noun",
+    "category": "Security",
+    "example": "Tietoturva on tärkeää ohjelmistokehityksessä.",
+    "source": "Test entry"
+  },
+  {
+    "id": 4,
+    "finnish": "ohjelmistokehitys",
+    "english": "software development",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Ohjelmistokehitys sisältää suunnittelua ja testausta.",
+    "source": "Test entry"
+  },
+  {
+    "id": 5,
+    "finnish": "käyttöjärjestelmä",
+    "english": "operating system",
+    "partOfSpeech": "noun",
+    "category": "Systems",
+    "example": "Käyttöjärjestelmä hallitsee tietokoneen resursseja.",
+    "source": "Test entry"
+  }
+]
