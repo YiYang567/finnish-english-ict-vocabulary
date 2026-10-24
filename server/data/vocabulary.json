@@ -5,7 +5,7 @@
     "finnish": "tietokanta",
     "english": "database",
     "partOfSpeech": "noun",
-    "category": "Database",
+    "category": "Databases",
     "example": "Tietokanta tallentaa tietoja.",
     "source": "Test entry"
   },
@@ -23,7 +23,7 @@
     "finnish": "tietoturva",
     "english": "information security",
     "partOfSpeech": "noun",
-    "category": "Security",
+    "category": "Cybersecurity",
     "example": "Tietoturva on tärkeää ohjelmistokehityksessä.",
     "source": "Test entry"
   },
@@ -41,7 +41,7 @@
     "finnish": "käyttöjärjestelmä",
     "english": "operating system",
     "partOfSpeech": "noun",
-    "category": "Systems",
+    "category": "Networks and Systems",
     "example": "Käyttöjärjestelmä hallitsee tietokoneen resursseja.",
     "source": "Test entry"
   }

@@ -6,6 +6,23 @@ function App() {
   const [vocabulary, setVocabulary] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [searchTerm, setSearchTerm] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState("All");
+
+  const filteredVocabulary = vocabulary.filter((word) => {
+  const search = searchTerm.toLowerCase().trim();
+
+  const matchesSearch =
+    word.finnish.toLowerCase().includes(search) ||
+    word.english.toLowerCase().includes(search);
+
+  const matchesCategory =
+    selectedCategory === "All" ||
+    word.category === selectedCategory;
+
+  return matchesSearch && matchesCategory;
+});
+ 
 
   useEffect(() => {
     async function fetchVocabulary() {
@@ -52,18 +69,41 @@ function App() {
       <section className="vocabulary-section">
         <h2>Vocabulary List</h2>
 
-        <input
-          type="text"
-          placeholder="Search Finnish or English..."
-          className="search-input"
-  />
+      <input
+        type="text"
+        placeholder="Search Finnish or English..."
+        className="search-input"
+        value={searchTerm}
+        onChange={(event) => setSearchTerm(event.target.value)}
+      />
+      <select
+        className="category-select"
+        value={selectedCategory}
+        onChange={(event) => setSelectedCategory(event.target.value)}
+      >
+        <option value="All">All Categories</option>
+        <option value="Programming">Programming</option>
+        <option value="Software Development">Software Development</option>
+        <option value="Databases">Databases</option>
+        <option value="Networks and Systems">Networks and Systems</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+        <option value="Development Tools and Practices">
+           Development Tools and Practices
+      </option>
+   </select>
 
-      <p>{vocabulary.length} vocabulary entries</p>
+
+
+      <p>
+      {searchTerm.trim()
+        ? `${filteredVocabulary.length} vocabulary entries found`
+        : `${vocabulary.length} vocabulary entries`}
+      </p>
 
 
 
         <div className="vocabulary-list">
-          {vocabulary.map((word) => (
+          {filteredVocabulary.map((word) => (
             <article className="word-card" key={word.id}>
               <div className="word-heading">
                 <h3>{word.finnish}</h3>

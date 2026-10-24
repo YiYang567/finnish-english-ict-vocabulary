@@ -85,18 +85,33 @@ h1 {
   }
 }
 
-.search-input {
+
+.search-input,
+.category-select {
+  display: block;
   width: 100%;
   max-width: 500px;
-  padding: 14px 16px;
-  margin: 12px 0;
+  min-height: 48px;
+  box-sizing: border-box;
+  margin: 12px auto;
+  padding: 12px 16px;
   font-size: 16px;
+  font-family: inherit;
   border: 1px solid #cbd5e1;
   border-radius: 8px;
-  box-sizing: border-box;
+  background: #ffffff;
+  color: #243047;
 }
 
-.search-input:focus {
+.search-input:focus,
+.category-select:focus {
   outline: 2px solid #93c5fd;
+  outline-offset: 1px;
   border-color: #2563eb;
 }
+
+.category-select {
+  cursor: pointer;
+}
+
+
