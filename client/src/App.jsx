@@ -1,9 +1,12 @@
 
 import { useEffect, useState } from "react";
 import "./App.css";
+import Flashcards from "./Flashcards";
 
 function App() {
   const [vocabulary, setVocabulary] = useState([]);
+  const [currentPage, setCurrentPage] = useState("vocabulary");
+
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
@@ -55,9 +58,33 @@ function App() {
     return <p>Error: {error}</p>;
   }
 
+  if (currentPage === "flashcards") {
   return (
+    <Flashcards
+      vocabulary={vocabulary}
+      onBack={() => setCurrentPage("vocabulary")}
+    />
+  );
+}
+
+    return (
     <main className="app">
       <header className="page-header">
+        <nav className="page-nav">
+          <button
+             onClick={() => setCurrentPage("vocabulary")}
+             className={currentPage === "vocabulary" ? "active" : ""}
+            >
+             Vocabulary List
+          </button>
+
+          <button
+            onClick={() => setCurrentPage("flashcards")}
+            className={currentPage === "flashcards" ? "active" : ""}
+  >
+            Flashcards
+          </button>
+        </nav>
         <p className="eyebrow">Finnish-English ICT Vocabulary</p>
         <h1>ICT Vocabulary Learning</h1>
         <p>
