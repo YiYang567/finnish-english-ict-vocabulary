@@ -2,6 +2,8 @@ import { useState } from "react";
 
 function Flashcards({ vocabulary, onBack }) {
   const [showAnswer, setShowAnswer] = useState(false);
+  const [currentIndex, setCurrentIndex] = useState(0);
+
   return (
     <main className="app">
       <nav className="page-nav">
@@ -26,13 +28,13 @@ function Flashcards({ vocabulary, onBack }) {
   {vocabulary.length > 0 ? (
     <article className="word-card">
       <p className="eyebrow">Finnish</p>
-      <h3>{vocabulary[0].finnish}</h3>
+      <h3>{vocabulary[currentIndex].finnish}</h3>
 
       
 
 
       {showAnswer ? (
-        <p className="translation">{vocabulary[0].english}</p>
+        <p className="translation">{vocabulary[currentIndex].english}</p>
        ) : (
         <p className="translation">Think of the English meaning...</p>
        )}
@@ -41,15 +43,39 @@ function Flashcards({ vocabulary, onBack }) {
        >
         {showAnswer ? "Hide Answer" : "Show Answer"}
       </button>
+      <div className="flashcard-navigation">
+  <button
+    onClick={() => {
+      setCurrentIndex((index) => Math.max(0, index - 1));
+      setShowAnswer(false);
+    }}
+    disabled={currentIndex === 0}
+  >
+    Previous
+  </button>
 
+  <span>
+    {currentIndex + 1} / {vocabulary.length}
+  </span>
 
-
-
+  <button
+    onClick={() => {
+      setCurrentIndex((index) =>
+        Math.min(vocabulary.length - 1, index + 1)
+      );
+      setShowAnswer(false);
+    }}
+    disabled={currentIndex === vocabulary.length - 1}
+  >
+    Next
+  </button>
+</div>
+      
 
       <p className="part-of-speech">
-        Part of speech: {vocabulary[0].partOfSpeech}
+        Part of speech: {vocabulary[currentIndex].partOfSpeech}
       </p>
-      <p className="example">{vocabulary[0].example}</p>
+      <p className="example">{vocabulary[currentIndex].example}</p>
     </article>
   ) : (
     <p>No vocabulary available.</p>
