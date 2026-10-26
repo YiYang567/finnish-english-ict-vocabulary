@@ -1,20 +1,29 @@
 
-function Favorites({ vocabulary, favorites, onBack, onOpenFlashcards }) {
+function Favorites({ 
+    vocabulary,
+     favorites,
+     onBack, 
+     onOpenFlashcards,
+     setFavorites,
+     }) {
   const favoriteWords = vocabulary.filter((word) =>
     favorites.includes(word.id)
   );
+  function removeFavorite(id) {
+    setFavorites((previousFavorites) =>
+      previousFavorites.filter((favoriteId) => favoriteId !== id)
+    );
+  }
+
 
   return (
     <main className="app">
       <nav className="page-nav">
         <button onClick={onBack}>
-          Vocabulary List
-        </button>
-
+          Vocabulary List</button>
         <button onClick={onOpenFlashcards}>
           Flashcards
         </button>
-
         <button className="active">
           Favorites
         </button>
@@ -23,7 +32,7 @@ function Favorites({ vocabulary, favorites, onBack, onOpenFlashcards }) {
       <header className="page-header">
         <p className="eyebrow">Finnish-English ICT Vocabulary</p>
         <h1>Favorites</h1>
-        <p>Review the ICT vocabulary you have saved.</p>
+        <p>Review and manage your saved ICT vocabulary.</p>
       </header>
 
       <section className="vocabulary-section">
@@ -51,6 +60,12 @@ function Favorites({ vocabulary, favorites, onBack, onOpenFlashcards }) {
                 </p>
 
                 <p className="example">{word.example}</p>
+                <button
+                  className="remove-favorite-button"
+                  onClick={() => removeFavorite(word.id)}
+                >
+                  ♥ Remove Favorite
+                </button>
               </article>
             ))}
           </div>

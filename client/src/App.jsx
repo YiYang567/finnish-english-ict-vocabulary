@@ -95,6 +95,7 @@ useEffect(() => {
       favorites={favorites}
       onBack={() => setCurrentPage("vocabulary")}
       onOpenFlashcards={() => setCurrentPage("flashcards")}
+      setFavorites={setFavorites}
     />
   );
 }

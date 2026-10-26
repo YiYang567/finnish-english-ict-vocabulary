@@ -260,3 +260,17 @@ section {
     gap: 8px;
   }
 }
+.remove-favorite-button {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #243047;
+  cursor: pointer;
+}
+
+.remove-favorite-button:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
