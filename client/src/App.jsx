@@ -6,7 +6,13 @@ import Favorites from "./Favorites";
 
 function App() {
   const [vocabulary, setVocabulary] = useState([]);
-  const [currentPage, setCurrentPage] = useState("vocabulary");
+  const [currentPage, setCurrentPage] = useState(() => {
+  const savedPage = localStorage.getItem("ict-vocabulary-current-page");
+
+  const validPages = ["vocabulary", "flashcards", "favorites"];
+
+  return validPages.includes(savedPage) ? savedPage : "vocabulary";
+});
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
@@ -45,6 +51,12 @@ useEffect(() => {
     JSON.stringify(favorites)
   );
 }, [favorites]); 
+useEffect(() => {
+  localStorage.setItem(
+    "ict-vocabulary-current-page",
+    currentPage
+  );
+}, [currentPage]);
 
   useEffect(() => {
     async function fetchVocabulary() {
