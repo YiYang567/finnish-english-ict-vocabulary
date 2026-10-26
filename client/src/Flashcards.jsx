@@ -1,8 +1,35 @@
-import { useState } from "react";
+import { useState} from "react";
 
-function Flashcards({ vocabulary, onBack }) {
+
+function Flashcards({
+  vocabulary,
+  favorites,
+  setFavorites,
+  onBack,
+  onOpenFavorites,
+}) {
   const [showAnswer, setShowAnswer] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
+  
+  const currentWord = vocabulary[currentIndex];
+
+  const isFavorite =
+  currentWord && favorites.includes(currentWord.id);
+
+  function toggleFavorite() {
+    if (!currentWord) return;
+
+    setFavorites((previousFavorites) => {
+      if (previousFavorites.includes(currentWord.id)) {
+        return previousFavorites.filter(
+          (id) => id !== currentWord.id
+      );
+    }
+
+       return [...previousFavorites, currentWord.id];
+  });
+}
+
 
   return (
     <main className="app">
@@ -14,6 +41,9 @@ function Flashcards({ vocabulary, onBack }) {
         <button className="active">
           Flashcards
         </button>
+        <button onClick={onOpenFavorites}>
+          Favorites
+          </button>
       </nav>
 
       <header className="page-header">
@@ -43,7 +73,7 @@ function Flashcards({ vocabulary, onBack }) {
        >
         {showAnswer ? "Hide Answer" : "Show Answer"}
       </button>
-      <div className="flashcard-navigation">
+<div className="flashcard-navigation">
   <button
     onClick={() => {
       setCurrentIndex((index) => Math.max(0, index - 1));
@@ -68,6 +98,16 @@ function Flashcards({ vocabulary, onBack }) {
     disabled={currentIndex === vocabulary.length - 1}
   >
     Next
+  </button>
+</div>
+
+<div className="favorite-action">
+  <button
+    type="button"
+    onClick={toggleFavorite}
+    disabled={!currentWord}
+  >
+    {isFavorite ? "♥ Remove Favorite" : "♡ Add to Favorites"}
   </button>
 </div>
       

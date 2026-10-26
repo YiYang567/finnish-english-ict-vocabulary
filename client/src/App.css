@@ -1,8 +1,11 @@
 
 #root {
+  width: 100%;
   max-width: 1000px;
   margin: 0 auto;
   padding: 32px 24px;
+  box-sizing: border-box;
+  min-width: 0;
 }
 
 .app {
@@ -31,7 +34,10 @@ h1 {
 
 .vocabulary-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 260px), 1fr)
+  );
   gap: 16px;
   margin-top: 20px;
 }
@@ -168,6 +174,89 @@ h1 {
 .word-card > button:hover {
   background: #1d4ed8;
 }
+.favorite-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
 
+.favorite-action button {
+  padding: 10px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #243047;
+  font-size: 14px;
+  cursor: pointer;
+}
 
+.favorite-action button:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
 
+.favorite-action button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Responsive layout improvements */
+
+.app {
+  width: 100%;
+  min-width: 0;
+}
+
+.page-header,
+.vocabulary-section,
+section {
+  min-width: 0;
+}
+
+.flashcard-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.flashcard-navigation button,
+.favorite-action button,
+.word-card button {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.word-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 20px 16px;
+  }
+
+  .page-header {
+    padding: 24px 0;
+  }
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .word-card {
+    padding: 16px;
+  }
+
+  .word-heading {
+    flex-wrap: wrap;
+  }
+
+  .page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

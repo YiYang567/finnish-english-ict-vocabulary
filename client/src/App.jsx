@@ -2,15 +2,29 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 import Flashcards from "./Flashcards";
+import Favorites from "./Favorites";
 
 function App() {
   const [vocabulary, setVocabulary] = useState([]);
   const [currentPage, setCurrentPage] = useState("vocabulary");
-
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
+
+  const [favorites, setFavorites] = useState(() => {
+    try {
+      const savedFavorites = localStorage.getItem(
+        "ict-vocabulary-favorites"
+    );
+
+      return savedFavorites ? JSON.parse(savedFavorites) : [];
+    } catch {
+      return [];
+  }
+});
+
+
 
   const filteredVocabulary = vocabulary.filter((word) => {
   const search = searchTerm.toLowerCase().trim();
@@ -25,7 +39,12 @@ function App() {
 
   return matchesSearch && matchesCategory;
 });
- 
+useEffect(() => {
+  localStorage.setItem(
+    "ict-vocabulary-favorites",
+    JSON.stringify(favorites)
+  );
+}, [favorites]); 
 
   useEffect(() => {
     async function fetchVocabulary() {
@@ -62,7 +81,20 @@ function App() {
   return (
     <Flashcards
       vocabulary={vocabulary}
+      favorites={favorites}
+      setFavorites={setFavorites}
       onBack={() => setCurrentPage("vocabulary")}
+      onOpenFavorites={() => setCurrentPage("favorites")}
+/>
+  );
+}
+  if (currentPage === "favorites") {
+  return (
+    <Favorites
+      vocabulary={vocabulary}
+      favorites={favorites}
+      onBack={() => setCurrentPage("vocabulary")}
+      onOpenFlashcards={() => setCurrentPage("flashcards")}
     />
   );
 }
@@ -83,6 +115,12 @@ function App() {
             className={currentPage === "flashcards" ? "active" : ""}
   >
             Flashcards
+          </button>
+          <button
+            onClick={() => setCurrentPage("favorites")}
+            className={currentPage === "favorites" ? "active" : ""}
+>
+            Favorites
           </button>
         </nav>
         <p className="eyebrow">Finnish-English ICT Vocabulary</p>
