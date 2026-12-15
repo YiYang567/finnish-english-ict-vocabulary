@@ -274,3 +274,158 @@ section {
   background: #eff6ff;
   border-color: #93c5fd;
 }
+
+.quiz-panel {
+  width: 100%;
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.quiz-progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.quiz-progress-track {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  transition: width 0.2s ease;
+}
+
+.quiz-question {
+  margin-top: 28px;
+}
+
+.quiz-term {
+  margin: 20px 0;
+  font-size: 28px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.quiz-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.quiz-option {
+  min-height: 56px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #243047;
+  font-size: 15px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+.quiz-option.correct {
+  border-color: #15803d;
+  background: #dcfce7;
+}
+
+.quiz-option.incorrect {
+  border-color: #b91c1c;
+  background: #fee2e2;
+}
+
+.quiz-feedback {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.feedback-correct {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.feedback-incorrect {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.quiz-feedback p {
+  margin-bottom: 0;
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.quiz-primary-button,
+.quiz-secondary-button {
+  padding: 10px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.quiz-primary-button {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+}
+
+.quiz-secondary-button {
+  background: #ffffff;
+  color: #243047;
+}
+
+.quiz-primary-button:disabled,
+.quiz-secondary-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quiz-score {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .quiz-panel {
+    padding: 16px;
+  }
+
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-actions {
+    flex-wrap: wrap;
+  }
+}

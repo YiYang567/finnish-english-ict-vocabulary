@@ -5,6 +5,7 @@ function Favorites({
      onBack, 
      onOpenFlashcards,
      setFavorites,
+     onOpenQuiz,
      }) {
   const favoriteWords = vocabulary.filter((word) =>
     favorites.includes(word.id)
@@ -27,6 +28,8 @@ function Favorites({
         <button className="active">
           Favorites
         </button>
+        <button onClick={onOpenQuiz}>
+          Quiz</button>
       </nav>
 
       <header className="page-header">

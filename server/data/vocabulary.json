@@ -1,48 +1,1064 @@
-
 [
   {
-    "id": 1,
+    "id": "ICT-001",
+    "finnish": "tietokantaosaaja",
+    "english": "database specialist",
+    "partOfSpeech": "noun",
+    "category": "Database",
+    "example": "Samassa kehittäjässä on usein sekä frontin että bäkkärin tekijä, integraatiovääntäjä ja tietokantaosaaja.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-002",
     "finnish": "tietokanta",
     "english": "database",
     "partOfSpeech": "noun",
-    "category": "Databases",
-    "example": "Tietokanta tallentaa tietoja.",
-    "source": "Test entry"
+    "category": "Database",
+    "example": "Kokemusta ohjelmistokehityksen käytännöistä: rajapinnoista, tietokannoista, versionhallinnasta, automaattisesta testauksesta ja koodikatselmoinneista sekä ymmärrystä ketterästä kehityksestä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
   },
   {
-    "id": 2,
+    "id": "ICT-003",
+    "finnish": "tuotetiedonhallinta",
+    "english": "product data management",
+    "partOfSpeech": "noun",
+    "category": "Database",
+    "example": "Etsimme asiakkaallemme Full Stack Developeria kehittämään ja ylläpitämään moderneja, pilvipohjaisia sovelluksia tuotetiedonhallinnan ja lifecycle managementin ympäristöön.",
+    "source": "S6: Academic Work – Full Stack Developer, Python / React / AWS"
+  },
+  {
+    "id": "ICT-004",
+    "finnish": "analytiikka",
+    "english": "analytics",
+    "partOfSpeech": "noun",
+    "category": "Database",
+    "example": "Rakennamme älykkäitä ja reaaliaikaisia analytiikkaratkaisuja niin teollisuuden kuin erilaisten liikkuvien laitteiden tarpeisiin.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-005",
+    "finnish": "lokidata",
+    "english": "log data",
+    "partOfSpeech": "noun",
+    "category": "Database",
+    "example": "Ymmärrystä tai kiinnostusta järjestelmien monitorointiin, lokidataan ja hälytyksiin",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-006",
     "finnish": "ohjelmointi",
     "english": "programming",
     "partOfSpeech": "noun",
     "category": "Programming",
-    "example": "Ohjelmointi vaatii harjoittelua.",
-    "source": "Test entry"
+    "example": "Perusosaamista ohjelmoinnista ja ohjelmistotestauksesta sekä kiinnostusta testien automatisointiin",
+    "source": "S7: Clevry – Junior Developer"
   },
   {
-    "id": 3,
-    "finnish": "tietoturva",
-    "english": "information security",
+    "id": "ICT-007",
+    "finnish": "koodi",
+    "english": "code",
     "partOfSpeech": "noun",
-    "category": "Cybersecurity",
-    "example": "Tietoturva on tärkeää ohjelmistokehityksessä.",
-    "source": "Test entry"
+    "category": "Programming",
+    "example": "Me teemme koodia joka kestää",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
   },
   {
-    "id": 4,
+    "id": "ICT-008",
+    "finnish": "koodipohja",
+    "english": "codebase",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Sovellat AI:ta koodipohjan ymmärtämiseen, suunnitteluun, ohjelmointiin, testaukseen, katselmointiin ja dokumentointiin.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-009",
+    "finnish": "full stack -kehitys",
+    "english": "full-stack development",
+    "partOfSpeech": "noun phrase",
+    "category": "Programming",
+    "example": "Kokonaisvaltaista full stack -kehityksen osaamista (Python, React, TypeScript)",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-010",
+    "finnish": "komponentti",
+    "english": "component",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Varmistat, että uudelleenkäytettävät AI-komponentit, kuten workflowt, promptit, evaluation-rakenteet ja integraatiomallit, syntyvät hallitusti ja arkkitehtonisesti kestävästi.",
+    "source": "S3: HiQ Oy – AI Solution & Platform Architect"
+  },
+  {
+    "id": "ICT-011",
+    "finnish": "virhe",
+    "english": "error, bug",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Ymmärrät tuotetun koodin, tunnistat virheitä ja varmistat toimivuuden testein ja katselmoinnilla.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-012",
+    "finnish": "frontti",
+    "english": "front end (colloquial)",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Samassa kehittäjässä on usein sekä frontin että bäkkärin tekijä, integraatiovääntäjä ja tietokantaosaaja.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-013",
+    "finnish": "bäkkäri",
+    "english": "back end (colloquial)",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Samassa kehittäjässä on usein sekä frontin että bäkkärin tekijä, integraatiovääntäjä ja tietokantaosaaja.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-014",
+    "finnish": "frontend-kehitys",
+    "english": "front-end development",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Kokemusta frontendkehityksestä (React)",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-015",
+    "finnish": "backend-osaaminen",
+    "english": "back-end expertise",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "vahvaa backend-osaamista Node.js/Typescriptistä",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-016",
+    "finnish": "bisneslogiikka",
+    "english": "business logic",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Rakettikehittäjän tärkeitä osaamisalueita ovat SPA:t, pilviympäristöt, taustajärjestelmät (rajapinnat, bisneslogiikka, tietokannat), testaus sekä DevOps.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-017",
+    "finnish": "SPA",
+    "english": "single-page application (SPA)",
+    "partOfSpeech": "abbreviation",
+    "category": "Programming",
+    "example": "Rakettikehittäjän tärkeitä osaamisalueita ovat SPA:t, pilviympäristöt, taustajärjestelmät (rajapinnat, bisneslogiikka, tietokannat), testaus sekä DevOps.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-018",
+    "finnish": "rajapinta",
+    "english": "interface (API)",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Rakettikehittäjän tärkeitä osaamisalueita ovat SPA:t, pilviympäristöt, taustajärjestelmät (rajapinnat, bisneslogiikka, tietokannat), testaus sekä DevOps.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-019",
+    "finnish": "prompti",
+    "english": "prompt",
+    "partOfSpeech": "noun",
+    "category": "Programming",
+    "example": "Seuraat myös API-käyttöä, jotta tekoälyn kustannukset pysyvät hallinnassa, ja dokumentoit agentin promptien kehitystä versiohistorioineen sekä niiden vaikutusta suorituskykyyn.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-020",
+    "finnish": "ohjelmistokehittäjä",
+    "english": "software developer",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Haemme Huutokaupat.comin kehitystiimiin itsenäistä ohjelmistokehittäjää",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-021",
+    "finnish": "kehittäjä",
+    "english": "developer",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Haemme itsenäistä mid–senior-tason kehittäjää.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-022",
+    "finnish": "tekoälyinsinööri",
+    "english": "AI engineer",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "—",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-023",
+    "finnish": "tuoteihminen",
+    "english": "product person (product-side colleague)",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "yhteistyössä kehittäjien, tuoteihmisten sekä testauksen kanssa",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-024",
+    "finnish": "konsultti",
+    "english": "consultant",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Plussaa, jos sinulla on aiempaa kokemusta konsulttina toimimisesta.",
+    "source": "S9: Gabria Oy – Product Engineer"
+  },
+  {
+    "id": "ICT-025",
+    "finnish": "sidosryhmä",
+    "english": "stakeholder",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Sujuvaa yhteistyötä teknisten ja ei-teknisten sidosryhmien kanssa",
+    "source": "S9: Gabria Oy – Product Engineer"
+  },
+  {
+    "id": "ICT-026",
+    "finnish": "integraatiovääntäjä",
+    "english": "integration specialist (colloquial)",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Samassa kehittäjässä on usein sekä frontin että bäkkärin tekijä, integraatiovääntäjä ja tietokantaosaaja.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-027",
+    "finnish": "ohjelmisto",
+    "english": "software",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Me teemme ohjelmistoja vaativiin ympäristöihin",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-028",
     "finnish": "ohjelmistokehitys",
     "english": "software development",
     "partOfSpeech": "noun",
-    "category": "Programming",
-    "example": "Ohjelmistokehitys sisältää suunnittelua ja testausta.",
-    "source": "Test entry"
+    "category": "Software Development",
+    "example": "Pääpaino on käytännön ohjelmistokehityksessä tarpeiden ymmärtämisestä suunnitteluun, toteutukseen, testaukseen ja tuotantoon viemiseen.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
   },
   {
-    "id": 5,
-    "finnish": "käyttöjärjestelmä",
-    "english": "operating system",
+    "id": "ICT-029",
+    "finnish": "ohjelmistoratkaisu",
+    "english": "software solution",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Suunnittelet, rakennat ja kehität turvallisia, skaalautuvia ja helposti ylläpidettäviä ohjelmistoratkaisuja asiakkaidemme tarpeisiin.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-030",
+    "finnish": "sovellus",
+    "english": "application",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Etsimme asiakkaallemme Full Stack Developeria kehittämään ja ylläpitämään moderneja, pilvipohjaisia sovelluksia tuotetiedonhallinnan ja lifecycle managementin ympäristöön.",
+    "source": "S6: Academic Work – Full Stack Developer, Python / React / AWS"
+  },
+  {
+    "id": "ICT-031",
+    "finnish": "web-sovellus",
+    "english": "web application",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Keskityt erityisesti web-sovellusten kehitykseen ja AI-integraatioihin parantaaksesi yrityksen sisäisiä prosesseja.",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-032",
+    "finnish": "kehitystiimi",
+    "english": "development team",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Haemme Huutokaupat.comin kehitystiimiin itsenäistä ohjelmistokehittäjää",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-033",
+    "finnish": "ominaisuus",
+    "english": "feature",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Ohjelmistokehittäjänä vastaat yksittäisten ominaisuuksien kehittämisestä, osallistut niiden suunnitteluun ja ratkot arjen teknisiä haasteita yhdessä tiimin kanssa.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-034",
+    "finnish": "vaatimusmäärittely",
+    "english": "requirements specification",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Asiantuntijoillamme on laaja-alaista kokemusta aina vaatimusmäärittelystä ylläpitoon",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-035",
+    "finnish": "suunnittelu",
+    "english": "design, planning",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "viet niitä suunnittelusta toteutukseen, testaukseen ja tuotantoon.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-036",
+    "finnish": "tekninen suunnittelu",
+    "english": "technical design",
+    "partOfSpeech": "noun phrase",
+    "category": "Software Development",
+    "example": "—",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-037",
+    "finnish": "toteutus",
+    "english": "implementation",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "viet niitä suunnittelusta toteutukseen, testaukseen ja tuotantoon.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-038",
+    "finnish": "tuotanto",
+    "english": "production (environment)",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "viet niitä suunnittelusta toteutukseen, testaukseen ja tuotantoon.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-039",
+    "finnish": "tuotantovalmis",
+    "english": "production-ready",
+    "partOfSpeech": "adjective",
+    "category": "Software Development",
+    "example": "Tuet tiimejä business intentistä tuotantovalmiiseen ratkaisuun.",
+    "source": "S3: HiQ Oy – AI Solution & Platform Architect"
+  },
+  {
+    "id": "ICT-040",
+    "finnish": "ylläpito",
+    "english": "maintenance",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Asiantuntijoillamme on laaja-alaista kokemusta aina vaatimusmäärittelystä ylläpitoon",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-041",
+    "finnish": "ylläpidettävyys",
+    "english": "maintainability",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Huolehdit muutosten testattavuudesta, ylläpidettävyydestä, suorituskyvystä ja luotettavuudesta.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-042",
+    "finnish": "suorituskyky",
+    "english": "performance",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Huolehdit muutosten testattavuudesta, ylläpidettävyydestä, suorituskyvystä ja luotettavuudesta.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-043",
+    "finnish": "luotettavuus",
+    "english": "reliability",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Huolehdit muutosten testattavuudesta, ylläpidettävyydestä, suorituskyvystä ja luotettavuudesta.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-044",
+    "finnish": "optimointi",
+    "english": "optimization",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Tulevia kehitysaihioita ovat esimerkiksi palvelukauppatapojen kehittäminen, frontendin optimointi ja SEO/GEO, personointi ja suosittelu",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-045",
+    "finnish": "kehittää",
+    "english": "to develop",
+    "partOfSpeech": "verb",
+    "category": "Software Development",
+    "example": "Kehität asiakkaille näkyviä toimintoja, taustajärjestelmiä ja sisäisiä työkaluja.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-046",
+    "finnish": "rakentaa",
+    "english": "to build",
+    "partOfSpeech": "verb",
+    "category": "Software Development",
+    "example": "Roolissa rakennat verkkopalveluamme ja sen taustajärjestelmiä sekä olet etunenässä kehittämässä AI-first-kehitystapoja yhdessä kokeneen tiimimme kanssa.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-047",
+    "finnish": "suunnitella",
+    "english": "to design, to plan",
+    "partOfSpeech": "verb",
+    "category": "Software Development",
+    "example": "Suunnittelet, rakennat ja kehität turvallisia, skaalautuvia ja helposti ylläpidettäviä ohjelmistoratkaisuja asiakkaidemme tarpeisiin.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-048",
+    "finnish": "ylläpitää",
+    "english": "to maintain",
+    "partOfSpeech": "verb",
+    "category": "Software Development",
+    "example": "Etsimme asiakkaallemme Full Stack Developeria kehittämään ja ylläpitämään moderneja, pilvipohjaisia sovelluksia tuotetiedonhallinnan ja lifecycle managementin ympäristöön.",
+    "source": "S6: Academic Work – Full Stack Developer, Python / React / AWS"
+  },
+  {
+    "id": "ICT-049",
+    "finnish": "käyttöliittymä",
+    "english": "user interface",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Hyvin suunniteltu käyttöliittymä ja laadukas tekninen toteutus takaavat, että ohjelmiston käyttö on sujuvaa, intuitiivista ja miellyttävää.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-050",
+    "finnish": "käyttäjäkokemus",
+    "english": "user experience",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Työsi vaikuttaa suoraan K-Ruoan digitaalisten palveluiden luotettavuuteen, suorituskykyyn ja käyttäjäkokemukseen.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-051",
+    "finnish": "hallintaliittymä",
+    "english": "administration interface",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Kehität tarvittaessa myös React-pohjaisia hallintaliittymiä.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-052",
+    "finnish": "arkkitehtuuri",
+    "english": "architecture",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Ymmärrystä skaalautuvasta arkkitehtuurista",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-053",
+    "finnish": "arkkitehtuuripäätös",
+    "english": "architecture decision",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Kokeneena kehittäjänä otat laajempaa vastuuta kokonaisuuksista: määrität projektin teknistä suuntaa, teet arkkitehtuuripäätöksiä ja huolehdit toimitusten laadusta.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-054",
+    "finnish": "verkkokauppa",
+    "english": "online store, e-commerce",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "KRuoan taustajärjestelmätiimi rakentaa ja ylläpitää verkkokaupan taustajärjestelmiä ja sisäisiä hallintaliittymiä modernissa AWSympäristössä.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-055",
+    "finnish": "tekoäly",
+    "english": "artificial intelligence",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Roolin keskiössä on tekoälyn hyödyntäminen osana digitaalisten tuotteiden, palveluiden ja kehitysprosessien rakentamista.",
+    "source": "S9: Gabria Oy – Product Engineer"
+  },
+  {
+    "id": "ICT-056",
+    "finnish": "tekoälyagentti",
+    "english": "AI agent",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Junior Developerina pääset mukaan kehittämään asiakkaamme monitorointi-infrastruktuuria ja siihen liittyvää tekoälyagenttia.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-057",
+    "finnish": "agentti",
+    "english": "agent",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Kykyä ohjata agenttien työskentelyä ja arvioida lopputulosta.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-058",
+    "finnish": "tekoälyratkaisu",
+    "english": "AI solution",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Kiinnostusta tekoälyratkaisuihin, kuten AI-agentteihin ja niiden ohjeistamiseen",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-059",
+    "finnish": "tekoälysovellus",
+    "english": "AI application",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Sisäisten tekoälysovellusten kehittäminen",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-060",
+    "finnish": "generatiivinen tekoäly",
+    "english": "generative AI",
+    "partOfSpeech": "noun phrase",
+    "category": "Software Development",
+    "example": "Ymmärrystä generatiivisesta tekoälystä, LLM-ratkaisuista, RAGista ja agentic AI -malleista.",
+    "source": "S3: HiQ Oy – AI Solution & Platform Architect"
+  },
+  {
+    "id": "ICT-061",
+    "finnish": "personointi",
+    "english": "personalization",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Tulevia kehitysaihioita ovat esimerkiksi palvelukauppatapojen kehittäminen, frontendin optimointi ja SEO/GEO, personointi ja suosittelu",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-062",
+    "finnish": "tietotekniikka",
+    "english": "information technology",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Soveltuvaa koulutusta tai meneillään olevia opintoja esimerkiksi ohjelmistokehityksen, tietotekniikan tai tietojenkäsittelyn alalta",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-063",
+    "finnish": "tietojenkäsittely",
+    "english": "information processing, computing",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Soveltuvaa koulutusta tai meneillään olevia opintoja esimerkiksi ohjelmistokehityksen, tietotekniikan tai tietojenkäsittelyn alalta",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-064",
+    "finnish": "IT-ala",
+    "english": "IT sector",
+    "partOfSpeech": "noun",
+    "category": "Software Development",
+    "example": "Vähintään kahden vuoden työkokemusta IT-alalta",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-065",
+    "finnish": "taustajärjestelmä",
+    "english": "backend system",
     "partOfSpeech": "noun",
     "category": "Networks and Systems",
-    "example": "Käyttöjärjestelmä hallitsee tietokoneen resursseja.",
-    "source": "Test entry"
+    "example": "Rakettikehittäjän tärkeitä osaamisalueita ovat SPA:t, pilviympäristöt, taustajärjestelmät (rajapinnat, bisneslogiikka, tietokannat), testaus sekä DevOps.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-066",
+    "finnish": "skaalautuva",
+    "english": "scalable",
+    "partOfSpeech": "adjective",
+    "category": "Networks and Systems",
+    "example": "Suunnittelet, rakennat ja kehität turvallisia, skaalautuvia ja helposti ylläpidettäviä ohjelmistoratkaisuja asiakkaidemme tarpeisiin.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-067",
+    "finnish": "integraatio",
+    "english": "integration",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Työskentelet PostgreSQL-tietokantojen ja integraatioiden parissa.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-068",
+    "finnish": "integrointi",
+    "english": "integration (process)",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Roolissasi vastaat tekoälyratkaisujen ja web-sovellusten kehittämisestä sekä integroinnista yrityksen järjestelmiin.",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-069",
+    "finnish": "järjestelmä",
+    "english": "system",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Parannat testiautomaatiota, toimitusputkia, havainnoitavuutta ja järjestelmän luotettavuutta.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-070",
+    "finnish": "verkkopalvelu",
+    "english": "web service, online service",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Usean vuoden kokemusta laajojen tai liiketoimintakriittisten verkkopalveluiden kehittämisestä",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-071",
+    "finnish": "alusta",
+    "english": "platform",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "AI:n hyödyntämistä viedään eteenpäin myös yhteisiä työnkulkuja ja agenttialustaa kehittämällä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-072",
+    "finnish": "pilviympäristö",
+    "english": "cloud environment",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Rakettikehittäjän tärkeitä osaamisalueita ovat SPA:t, pilviympäristöt, taustajärjestelmät (rajapinnat, bisneslogiikka, tietokannat), testaus sekä DevOps.",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-073",
+    "finnish": "pilvipalvelu",
+    "english": "cloud service",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Perustason osaaminen Azure-pilvipalveluista",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-074",
+    "finnish": "pilvipohjainen",
+    "english": "cloud-based",
+    "partOfSpeech": "adjective",
+    "category": "Networks and Systems",
+    "example": "Etsimme asiakkaallemme Full Stack Developeria kehittämään ja ylläpitämään moderneja, pilvipohjaisia sovelluksia tuotetiedonhallinnan ja lifecycle managementin ympäristöön.",
+    "source": "S6: Academic Work – Full Stack Developer, Python / React / AWS"
+  },
+  {
+    "id": "ICT-075",
+    "finnish": "kontti",
+    "english": "container",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Pilvi, kontit ja tietokannat: AWS, Azure, GCP, Docker, Kubernetes, Linux, SQL",
+    "source": "S5: Rakettitiede Oy – Kokenut ohjelmistokehittäjä"
+  },
+  {
+    "id": "ICT-076",
+    "finnish": "infrastruktuuri",
+    "english": "infrastructure",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Kehität AWS-ympäristöä ja infrastruktuuria Terraformilla.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-077",
+    "finnish": "monitorointi",
+    "english": "monitoring",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Ymmärrystä tai kiinnostusta järjestelmien monitorointiin, lokidataan ja hälytyksiin",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-078",
+    "finnish": "hälytys",
+    "english": "alert, alarm",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Ymmärrystä tai kiinnostusta järjestelmien monitorointiin, lokidataan ja hälytyksiin",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-079",
+    "finnish": "mittari",
+    "english": "metric",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "määrittelet mittarit, joilla agentin kokonaistarkkuutta seurataan",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-080",
+    "finnish": "havainnoitavuus",
+    "english": "observability",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Parannat testiautomaatiota, toimitusputkia, havainnoitavuutta ja järjestelmän luotettavuutta.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-081",
+    "finnish": "sulautettu järjestelmä",
+    "english": "embedded system",
+    "partOfSpeech": "noun phrase",
+    "category": "Networks and Systems",
+    "example": "Maineemme sulautettujen järjestelmien erikoisosaajina ei ole liioittelua.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-082",
+    "finnish": "laiteajuri",
+    "english": "device driver",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Olemme kehittäneet vaativia embedded-ohjelmistoja, embedded Linuxia, firmwarea, laiteajureita, real-time-järjestelmiä, ohjelmistoja mikrokontrollereille ja teollisuuden automaatiota turvallisuuskriittisiin ympäristöihin jo yli 20 vuoden ajan.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-083",
+    "finnish": "mikrokontrolleri",
+    "english": "microcontroller",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Olemme kehittäneet vaativia embedded-ohjelmistoja, embedded Linuxia, firmwarea, laiteajureita, real-time-järjestelmiä, ohjelmistoja mikrokontrollereille ja teollisuuden automaatiota turvallisuuskriittisiin ympäristöihin jo yli 20 vuoden ajan.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-084",
+    "finnish": "firmware",
+    "english": "firmware",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Olemme kehittäneet vaativia embedded-ohjelmistoja, embedded Linuxia, firmwarea, laiteajureita, real-time-järjestelmiä, ohjelmistoja mikrokontrollereille ja teollisuuden automaatiota turvallisuuskriittisiin ympäristöihin jo yli 20 vuoden ajan.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-085",
+    "finnish": "real-time-järjestelmä",
+    "english": "real-time system",
+    "partOfSpeech": "noun",
+    "category": "Networks and Systems",
+    "example": "Olemme kehittäneet vaativia embedded-ohjelmistoja, embedded Linuxia, firmwarea, laiteajureita, real-time-järjestelmiä, ohjelmistoja mikrokontrollereille ja teollisuuden automaatiota turvallisuuskriittisiin ympäristöihin jo yli 20 vuoden ajan.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-086",
+    "finnish": "reaaliaikainen",
+    "english": "real-time",
+    "partOfSpeech": "adjective",
+    "category": "Networks and Systems",
+    "example": "Rakennamme älykkäitä ja reaaliaikaisia analytiikkaratkaisuja niin teollisuuden kuin erilaisten liikkuvien laitteiden tarpeisiin.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-087",
+    "finnish": "turvallisuuskriittinen",
+    "english": "safety-critical",
+    "partOfSpeech": "adjective",
+    "category": "Networks and Systems",
+    "example": "Olemme kehittäneet vaativia embedded-ohjelmistoja, embedded Linuxia, firmwarea, laiteajureita, real-time-järjestelmiä, ohjelmistoja mikrokontrollereille ja teollisuuden automaatiota turvallisuuskriittisiin ympäristöihin jo yli 20 vuoden ajan.",
+    "source": "S4: Bitwise – Ohjelmistoratkaisuja (company website)"
+  },
+  {
+    "id": "ICT-088",
+    "finnish": "turvallinen",
+    "english": "secure, safe",
+    "partOfSpeech": "adjective",
+    "category": "Cybersecurity",
+    "example": "Suunnittelet, rakennat ja kehität turvallisia, skaalautuvia ja helposti ylläpidettäviä ohjelmistoratkaisuja asiakkaidemme tarpeisiin.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-089",
+    "finnish": "tietoturvakriittinen",
+    "english": "security-critical",
+    "partOfSpeech": "adjective",
+    "category": "Cybersecurity",
+    "example": "Kokemusta säännellystä tai tietoturvakriittisestä ympäristöstä.",
+    "source": "S3: HiQ Oy – AI Solution & Platform Architect"
+  },
+  {
+    "id": "ICT-090",
+    "finnish": "turvallisuusselvitys",
+    "english": "security clearance",
+    "partOfSpeech": "noun",
+    "category": "Cybersecurity",
+    "example": "Työskentely asiakkaidemme kanssa vaatii usein turvallisuusselvityksen sekä mm. luottotietojen tarkistuksen.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-091",
+    "finnish": "testausinsinööri",
+    "english": "test engineer",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "—",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-092",
+    "finnish": "ohjelmistotestaaja",
+    "english": "software tester",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "—",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-093",
+    "finnish": "testiautomaatio-osaaja",
+    "english": "test automation specialist",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Voit olla taustaltasi esimerkiksi: … Testiautomaatio-osaaja",
+    "source": "S9: Gabria Oy – Product Engineer"
+  },
+  {
+    "id": "ICT-094",
+    "finnish": "koodikatselmointi",
+    "english": "code review",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta ohjelmistokehityksen käytännöistä: rajapinnoista, tietokannoista, versionhallinnasta, automaattisesta testauksesta ja koodikatselmoinneista sekä ymmärrystä ketterästä kehityksestä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-095",
+    "finnish": "versionhallinta",
+    "english": "version control",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta ohjelmistokehityksen käytännöistä: rajapinnoista, tietokannoista, versionhallinnasta, automaattisesta testauksesta ja koodikatselmoinneista sekä ymmärrystä ketterästä kehityksestä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-096",
+    "finnish": "versiohistoria",
+    "english": "version history",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Seuraat myös API-käyttöä, jotta tekoälyn kustannukset pysyvät hallinnassa, ja dokumentoit agentin promptien kehitystä versiohistorioineen sekä niiden vaikutusta suorituskykyyn.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-097",
+    "finnish": "ketterä kehitys",
+    "english": "agile development",
+    "partOfSpeech": "noun phrase",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta ohjelmistokehityksen käytännöistä: rajapinnoista, tietokannoista, versionhallinnasta, automaattisesta testauksesta ja koodikatselmoinneista sekä ymmärrystä ketterästä kehityksestä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-098",
+    "finnish": "dokumentaatio",
+    "english": "documentation",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Tehtävääsi kuuluu myös testien kirjoittaminen, ajaminen ja automatisointi sekä selkeän teknisen dokumentaation ylläpitäminen.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-099",
+    "finnish": "työnkulku",
+    "english": "workflow",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "AI:n hyödyntämistä viedään eteenpäin myös yhteisiä työnkulkuja ja agenttialustaa kehittämällä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-100",
+    "finnish": "dokumentoida",
+    "english": "to document",
+    "partOfSpeech": "verb",
+    "category": "Development Tools and Practices",
+    "example": "Seuraat myös API-käyttöä, jotta tekoälyn kustannukset pysyvät hallinnassa, ja dokumentoit agentin promptien kehitystä versiohistorioineen sekä niiden vaikutusta suorituskykyyn.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-101",
+    "finnish": "DevOps",
+    "english": "DevOps",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Hallitset DevOpsin toimintatavat ja ymmärrät testiautomaation merkityksen osana CI/CD-putkea.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-102",
+    "finnish": "jatkuva toimitus",
+    "english": "continuous delivery",
+    "partOfSpeech": "noun phrase",
+    "category": "Development Tools and Practices",
+    "example": "Automaatio, testaus, DevOps-ajattelu ja jatkuva toimitus ovat meillä luonnollinen osa tekemistä.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-103",
+    "finnish": "toimitusputki",
+    "english": "delivery pipeline",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Parannat testiautomaatiota, toimitusputkia, havainnoitavuutta ja järjestelmän luotettavuutta.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-104",
+    "finnish": "CI/CD-putki",
+    "english": "CI/CD pipeline",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Hallitset DevOpsin toimintatavat ja ymmärrät testiautomaation merkityksen osana CI/CD-putkea.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-105",
+    "finnish": "CI/CD-työkalu",
+    "english": "CI/CD tool",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta CI/CD-työkaluista, kuten Jenkinsistä.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-106",
+    "finnish": "automaatio",
+    "english": "automation",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Automaatio, testaus, DevOps-ajattelu ja jatkuva toimitus ovat meillä luonnollinen osa tekemistä.",
+    "source": "S8: Solita – Kokenut Node.js-kehittäjä"
+  },
+  {
+    "id": "ICT-107",
+    "finnish": "testaus",
+    "english": "testing",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Pääpaino on käytännön ohjelmistokehityksessä tarpeiden ymmärtämisestä suunnitteluun, toteutukseen, testaukseen ja tuotantoon viemiseen.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-108",
+    "finnish": "ohjelmistotestaus",
+    "english": "software testing",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Perusosaamista ohjelmoinnista ja ohjelmistotestauksesta sekä kiinnostusta testien automatisointiin",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-109",
+    "finnish": "testi",
+    "english": "test",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Tehtävääsi kuuluu myös testien kirjoittaminen, ajaminen ja automatisointi sekä selkeän teknisen dokumentaation ylläpitäminen.",
+    "source": "S7: Clevry – Junior Developer"
+  },
+  {
+    "id": "ICT-110",
+    "finnish": "testiautomaatio",
+    "english": "test automation",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Parannat testiautomaatiota, toimitusputkia, havainnoitavuutta ja järjestelmän luotettavuutta.",
+    "source": "S11: K-ryhmä – Experienced Full Stack Developer (KRuoka)"
+  },
+  {
+    "id": "ICT-111",
+    "finnish": "automaatiotyökalu",
+    "english": "automation tool",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemus muista automaatiotyökaluista, kuten Playwrightista katsotaan eduksi.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-112",
+    "finnish": "API-testaus",
+    "english": "API testing",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta API-testauksesta.",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-113",
+    "finnish": "testattavuus",
+    "english": "testability",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Huolehdit muutosten testattavuudesta, ylläpidettävyydestä, suorituskyvystä ja luotettavuudesta.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-114",
+    "finnish": "testausmenetelmä",
+    "english": "testing method",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "—",
+    "source": "S10: HiQ Oy – Senior Test Automation Engineer"
+  },
+  {
+    "id": "ICT-115",
+    "finnish": "laadunvarmistus",
+    "english": "quality assurance",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Työ voi painottua taustastasi ja hankkeen tarpeista riippuen esimerkiksi ohjelmistokehitykseen, integraatioihin, automaatioon, laadunvarmistukseen, pilviympäristöihin tai AI-ratkaisujen käytännön soveltamiseen.",
+    "source": "S9: Gabria Oy – Product Engineer"
+  },
+  {
+    "id": "ICT-116",
+    "finnish": "katselmointi",
+    "english": "(code) review",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Sovellat AI:ta koodipohjan ymmärtämiseen, suunnitteluun, ohjelmointiin, testaukseen, katselmointiin ja dokumentointiin.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
+  },
+  {
+    "id": "ICT-117",
+    "finnish": "tekoälytyökalu",
+    "english": "AI tool",
+    "partOfSpeech": "noun",
+    "category": "Development Tools and Practices",
+    "example": "Kokemusta LangChain-ekosysteemistä tai vastaavista tekoälytyökaluista",
+    "source": "S2: Academic Work Finland Oy (Avain Vuokra-asunnot Oy) – AI Fullstack Developer"
+  },
+  {
+    "id": "ICT-118",
+    "finnish": "AI-avusteinen kehitys",
+    "english": "AI-assisted development",
+    "partOfSpeech": "noun phrase",
+    "category": "Development Tools and Practices",
+    "example": "Käytännön kokemusta AI-avusteisesta kehityksestä.",
+    "source": "S1: Mezzoforte Oy – AI Full Stack Developer"
   }
 ]

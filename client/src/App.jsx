@@ -3,13 +3,18 @@ import { useEffect, useState } from "react";
 import "./App.css";
 import Flashcards from "./Flashcards";
 import Favorites from "./Favorites";
+import Quiz from "./Quiz";
+
+function normalizeFinnishSearch(value) {
+  return value.toLowerCase().replace(/ä/g, "a").replace(/ö/g, "o");
+}
 
 function App() {
   const [vocabulary, setVocabulary] = useState([]);
   const [currentPage, setCurrentPage] = useState(() => {
   const savedPage = localStorage.getItem("ict-vocabulary-current-page");
 
-  const validPages = ["vocabulary", "flashcards", "favorites"];
+  const validPages = ["vocabulary", "flashcards", "favorites","quiz"];
 
   return validPages.includes(savedPage) ? savedPage : "vocabulary";
 });
@@ -33,10 +38,10 @@ function App() {
 
 
   const filteredVocabulary = vocabulary.filter((word) => {
-  const search = searchTerm.toLowerCase().trim();
+  const search = normalizeFinnishSearch(searchTerm.trim());
 
   const matchesSearch =
-    word.finnish.toLowerCase().includes(search) ||
+    normalizeFinnishSearch(word.finnish).includes(search) ||
     word.english.toLowerCase().includes(search);
 
   const matchesCategory =
@@ -89,6 +94,15 @@ useEffect(() => {
     return <p>Error: {error}</p>;
   }
 
+  if (currentPage === "quiz") {
+  return (
+    <Quiz
+      vocabulary={vocabulary}
+      onBack={() => setCurrentPage("vocabulary")}
+    />
+  );
+}
+
   if (currentPage === "flashcards") {
   return (
     <Flashcards
@@ -97,6 +111,7 @@ useEffect(() => {
       setFavorites={setFavorites}
       onBack={() => setCurrentPage("vocabulary")}
       onOpenFavorites={() => setCurrentPage("favorites")}
+      onOpenQuiz={() => setCurrentPage("quiz")}
 />
   );
 }
@@ -108,6 +123,7 @@ useEffect(() => {
       onBack={() => setCurrentPage("vocabulary")}
       onOpenFlashcards={() => setCurrentPage("flashcards")}
       setFavorites={setFavorites}
+      onOpenQuiz={() => setCurrentPage("quiz")}
     />
   );
 }
@@ -125,16 +141,18 @@ useEffect(() => {
 
           <button
             onClick={() => setCurrentPage("flashcards")}
-            className={currentPage === "flashcards" ? "active" : ""}
-  >
+            className={currentPage === "flashcards" ? "active" : ""}>
             Flashcards
           </button>
           <button
             onClick={() => setCurrentPage("favorites")}
-            className={currentPage === "favorites" ? "active" : ""}
->
+            className={currentPage === "favorites" ? "active" : ""}>
             Favorites
           </button>
+          <button
+          onClick={() => setCurrentPage("quiz")}className={currentPage === "quiz" ? "active" : ""}>
+            Quiz
+            </button>
         </nav>
         <p className="eyebrow">Finnish-English ICT Vocabulary</p>
         <h1>ICT Vocabulary Learning</h1>
@@ -162,7 +180,7 @@ useEffect(() => {
         <option value="All">All Categories</option>
         <option value="Programming">Programming</option>
         <option value="Software Development">Software Development</option>
-        <option value="Databases">Databases</option>
+        <option value="Database">Databases</option>
         <option value="Networks and Systems">Networks and Systems</option>
         <option value="Cybersecurity">Cybersecurity</option>
         <option value="Development Tools and Practices">
@@ -173,10 +191,11 @@ useEffect(() => {
 
 
       <p>
-      {searchTerm.trim()
-        ? `${filteredVocabulary.length} vocabulary entries found`
-        : `${vocabulary.length} vocabulary entries`}
+        {filteredVocabulary.length} words
       </p>
+
+  
+
 
 
 

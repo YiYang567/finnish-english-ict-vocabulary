@@ -7,6 +7,7 @@ function Flashcards({
   setFavorites,
   onBack,
   onOpenFavorites,
+  onOpenQuiz,
 }) {
   const [showAnswer, setShowAnswer] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -43,6 +44,9 @@ function Flashcards({
         </button>
         <button onClick={onOpenFavorites}>
           Favorites
+          </button>
+        <button onClick={onOpenQuiz}>
+          Quiz
           </button>
       </nav>
 
