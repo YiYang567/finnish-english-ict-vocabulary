@@ -34,7 +34,7 @@ function createQuestions(vocabulary, count = 10) {
   });
 }
 
-function Quiz({ vocabulary, onBack }) {
+function Quiz({ vocabulary, onBack, onOpenFlashcards, onOpenFavorites }) {
   const [round, setRound] = useState(0);
 
   return (
@@ -42,12 +42,20 @@ function Quiz({ vocabulary, onBack }) {
       key={round}
       vocabulary={vocabulary}
       onBack={onBack}
+      onOpenFlashcards={onOpenFlashcards}
+      onOpenFavorites={onOpenFavorites}
       onRestart={() => setRound((previous) => previous + 1)}
     />
   );
 }
 
-function QuizRound({ vocabulary, onBack, onRestart }) {
+function QuizRound({
+  vocabulary,
+  onBack,
+  onOpenFlashcards,
+  onOpenFavorites,
+  onRestart,
+}) {
   const [questions] = useState(() => createQuestions(vocabulary));
   const [answers, setAnswers] = useState({});
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -78,7 +86,11 @@ function QuizRound({ vocabulary, onBack, onRestart }) {
   if (questions.length === 0) {
     return (
       <main className="app">
-        <button onClick={onBack}>Back to Vocabulary List</button>
+        <QuizNavigation
+          onBack={onBack}
+          onOpenFlashcards={onOpenFlashcards}
+          onOpenFavorites={onOpenFavorites}
+        />
         <h1>Quiz</h1>
         <p>At least four vocabulary entries are needed to start.</p>
       </main>
@@ -90,10 +102,11 @@ function QuizRound({ vocabulary, onBack, onRestart }) {
 
     return (
       <main className="app">
-        <nav className="page-nav">
-          <button onClick={onBack}>Vocabulary List</button>
-          <button className="active">Quiz</button>
-        </nav>
+        <QuizNavigation
+          onBack={onBack}
+          onOpenFlashcards={onOpenFlashcards}
+          onOpenFavorites={onOpenFavorites}
+        />
 
         <header className="page-header">
           <p className="eyebrow">Finnish-English ICT Vocabulary</p>
@@ -122,10 +135,11 @@ function QuizRound({ vocabulary, onBack, onRestart }) {
 
   return (
     <main className="app">
-      <nav className="page-nav">
-        <button onClick={onBack}>Vocabulary List</button>
-        <button className="active">Quiz</button>
-      </nav>
+        <QuizNavigation
+          onBack={onBack}
+          onOpenFlashcards={onOpenFlashcards}
+          onOpenFavorites={onOpenFavorites}
+        />
 
       <header className="page-header">
         <p className="eyebrow">Finnish-English ICT Vocabulary</p>
@@ -238,6 +252,17 @@ function QuizRound({ vocabulary, onBack, onRestart }) {
         </div>
       </section>
     </main>
+  );
+}
+
+function QuizNavigation({ onBack, onOpenFlashcards, onOpenFavorites }) {
+  return (
+    <nav className="page-nav">
+      <button onClick={onBack}>Vocabulary List</button>
+      <button onClick={onOpenFlashcards}>Flashcards</button>
+      <button onClick={onOpenFavorites}>Favorites</button>
+      <button className="active">Quiz</button>
+    </nav>
   );
 }
 

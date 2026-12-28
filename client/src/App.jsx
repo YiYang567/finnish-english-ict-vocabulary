@@ -99,6 +99,8 @@ useEffect(() => {
     <Quiz
       vocabulary={vocabulary}
       onBack={() => setCurrentPage("vocabulary")}
+      onOpenFlashcards={() => setCurrentPage("flashcards")}
+      onOpenFavorites={() => setCurrentPage("favorites")}
     />
   );
 }
